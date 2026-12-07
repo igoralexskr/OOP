@@ -13,11 +13,11 @@ class Lecturer(Mentor):
         self.courses_attached = []
 
 
-
 class Reviewer(Mentor):
 
     def __init__(self, name, surname):
         super().__init__(name, surname)
+        self.courses_attached = []
 
 lecturer = Lecturer('Иван', 'Иванов')
 reviewer = Reviewer('Пётр', 'Петров')
