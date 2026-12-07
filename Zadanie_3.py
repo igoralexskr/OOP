@@ -107,3 +107,7 @@ print(student.__str__())
 print(lecturer.__str__())
 print(reviewer.__str__())
 
+if student.average_grade >= lecturer.average_grade:
+    print('Студент выше')
+else:
+    print('Лектор выше')
